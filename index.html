@@ -11,117 +11,121 @@
 </head>
 <body>
 
-<nav>
-    <div class="logo">VIGO SOLAR</div>
+<nav class="navbar">
 
-    <ul>
+    <div class="logo">
+        VIGO SOLAR
+    </div>
+
+    <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </div>
+
 </nav>
 
 <section class="hero" id="home">
 
-    <img src="../banner.jpeg" alt="VIGO Banner" class="hero-img">
+    <img src="banner.jpeg" alt="Banner" class="hero-img">
 
     <div class="overlay"></div>
 
+</section>
+
+<section id="about" class="section">
+
+    <h2>About Us</h2>
+
+    <p>
+        VIGO Solar & Infra EPC provides Residential,
+        Commercial and Industrial Solar Solutions
+        across Rajasthan.
+    </p>
+
+</section>
+
+<section id="services" class="section">
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>☀ Rooftop Solar</h3>
+            <p>Solar solutions for homes and offices.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ EPC Solutions</h3>
+            <p>Engineering, Procurement & Construction.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏭 Industrial Solar</h3>
+            <p>Large scale industrial solar projects.</p>
+        </div>
+
+    </div>
 
 </section>
 
 <section class="stats">
 
-    <div class="box">
+    <div>
         <h2>500+</h2>
         <p>Projects</p>
     </div>
 
-    <div class="box">
+    <div>
         <h2>1000+</h2>
         <p>Customers</p>
     </div>
 
-    <div class="box">
+    <div>
         <h2>24/7</h2>
         <p>Support</p>
     </div>
 
 </section>
 
-<section id="services">
+<section id="contact" class="section">
 
-<h2 class="title">Our Services</h2>
+    <h2>Contact Us</h2>
 
-<div class="cards">
+    <div class="contact-box">
 
-<div class="card">
-<h3>☀ Rooftop Solar</h3>
-<p>Residential & Commercial Solar Solutions</p>
-</div>
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+91 97721 34553</p>
+        </div>
 
-<div class="card">
-<h3>⚡ EPC Solutions</h3>
-<p>Engineering Procurement & Construction</p>
-</div>
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>vigosolarinfra@gmail.com</p>
+        </div>
 
-<div class="card">
-<h3>🏭 Industrial Solar</h3>
-<p>Large Scale Industrial Solar Projects</p>
-</div>
+        <div class="contact-card">
+            <h3>Location</h3>
+            <p>Phalodi, Rajasthan</p>
+        </div>
 
-</div>
-
-</section>
-
-<section class="why">
-
-<h2>Why Choose Us</h2>
-
-<div class="why-box">
-
-<div>✔ Reliable Support</div>
-<div>✔ Strong Execution</div>
-<div>✔ Sustainable Future</div>
-
-</div>
-
-</section>
-
-<section id="contact">
-
-<h2 class="title">Contact Us</h2>
-
-<div class="contact">
-
-<div class="contact-card">
-<h3>Head Office</h3>
-<p>Opposite Railway Station</p>
-<p>Phalodi, Rajasthan</p>
-</div>
-
-<div class="contact-card">
-<h3>Branch Office</h3>
-<p>Jalori Gate</p>
-<p>Jodhpur, Rajasthan</p>
-</div>
-
-<div class="contact-card">
-<h3>Contact</h3>
-<p>📞 +91 97721 34553</p>
-<p>📧 vigosolarinfra@gmail.com</p>
-<p>🌐 www.vigosolarinfra.com</p>
-</div>
-
-</div>
+    </div>
 
 </section>
 
 <footer>
-© 2026 VIGO Solar & Infra EPC
+    © 2026 VIGO Solar & Infra EPC
 </footer>
 
-<a href="https://wa.me/919772134553" class="whatsapp">💬</a>
+<a href="https://wa.me/919772134553" class="whatsapp">
+💬
+</a>
 
 <script src="script.js"></script>
 

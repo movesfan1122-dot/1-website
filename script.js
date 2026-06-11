@@ -1,11 +1,7 @@
-window.addEventListener("scroll", () => {
+function toggleMenu(){
 
-const nav = document.querySelector("nav");
+document
+.getElementById("navLinks")
+.classList.toggle("show");
 
-if(window.scrollY > 50){
-nav.style.background = "#061c49";
-}else{
-nav.style.background = "#0B2C6B";
 }
-
-});
